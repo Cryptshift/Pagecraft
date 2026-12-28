@@ -1,0 +1,13 @@
+# Allow new source only after explicit review.
+*
+!/.gitignore
+!/README.md
+!/NOTICE.md
+!/LICENSE
+!/build.sh
+!/Sources/
+!/Sources/*.swift
+!/Sources/Bridge.c
+!/Sources/Bridge.h
+!/Tests/
+!/Tests/Checks.swift
